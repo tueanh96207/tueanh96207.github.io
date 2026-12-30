@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 1: Thao tác với tệp tin &amp; thư mục - Phan Tuệ Anh</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/main.js"></script>
+</head>
+<body id="top">
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">TA</span>
+        <span>Phan Tuệ Anh · Portfolio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Giới thiệu</a>
+        <a href="projects.html" class="active">Dự án (6 bài)</a>
+        <a href="summary.html">Tổng kết</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn btn-outline btn-sm" type="button">Light</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="projects.html">Dự án</a> / Bài 1 · Mục 1.4</div>
+
+    <section class="hero" style="padding:2rem 2.25rem;">
+      <span class="hero-tag">Bài 1 · Mục 1.4 · Máy tính và các thiết bị ngoại vi</span>
+      <h1>Thao tác cơ bản với tệp tin và thư mục</h1>
+      <p class="hero-sub" style="margin-bottom:0;">
+        Thực hành toàn bộ vòng đời quản trị tệp trên Windows File Explorer, đồng thời thiết lập cấu trúc thư mục tối ưu và quy tắc đặt tên tệp chuẩn cho sinh viên Khoa học dữ liệu.
+      </p>
+      <div style="margin-top:1.15rem; display:flex; gap:0.65rem; flex-wrap:wrap;">
+        <a href="assets/files/bai-1-tep-tin-thu-muc.docx" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Tải tệp gốc Bài 1 (.DOCX) ↗</a>
+      </div>
+    </section>
+
+    <nav class="quick-jump" aria-label="Mục lục nhanh">
+      <span class="quick-jump-label">Mục lục:</span>
+      <a href="#sec-1">1. Mục tiêu</a>
+      <a href="#sec-2">2. Quy trình</a>
+      <a href="#sec-3">3. Sản phẩm &amp; Minh chứng</a>
+      <a href="#sec-4">4. Phân tích</a>
+      <a href="#sec-5">5. Ứng dụng KHDL</a>
+    </nav>
+
+    <section class="section" id="sec-1">
+      <h2 class="section-title"><span class="section-num">1</span> Mục tiêu bài tập</h2>
+      <div class="card prose">
+        <ul>
+          <li>Thành thạo 12 thao tác quản trị tệp tin &amp; thư mục cơ bản trên hệ điều hành Windows (truy cập ổ đĩa dữ liệu, tạo/đổi tên, sao chép <code>Ctrl+C/V</code>, di chuyển <code>Ctrl+X/V</code>, xóa tạm vào Recycle Bin, xóa vĩnh viễn <code>Shift+Delete</code> và khôi phục).</li>
+          <li>Thiết lập <strong>cấu trúc thư mục phân cấp tối ưu</strong> và <strong>quy tắc đặt tên tệp nhất quán</strong> để quản lý tài liệu học tập và dữ liệu dự án không bị thất lạc hay trùng lặp phiên bản.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="sec-2">
+      <h2 class="section-title"><span class="section-num">2</span> Quy trình thực hiện &amp; Quy tắc đã thiết lập</h2>
+      <div class="card prose">
+        <h3>A. Quy trình thực hành 12 bước trên ổ đĩa dữ liệu (<code>E:\</code>)</h3>
+        <ol>
+          <li>Mở <strong>File Explorer</strong> (<code>Windows + E</code>) và chọn ổ đĩa không phải ổ hệ thống (<code>E:\</code>) để bảo vệ dữ liệu khi cài lại hệ điều hành.</li>
+          <li>Tạo thư mục gốc <code>ThucHanh_PhanTueAnh</code> và thư mục con <code>TaiLieu</code>.</li>
+          <li>Tạo tệp <code>GhiChu.txt</code>, đổi tên thành <code>GhiChuQuanTrong.txt</code>, sau đó <strong>Copy &amp; Paste</strong> vào <code>TaiLieu</code>.</li>
+          <li>Tạo tệp <code>DiChuyen.txt</code> tại thư mục gốc, thực hiện <strong>Cut &amp; Paste</strong> vào <code>TaiLieu</code> (xác nhận tệp biến mất ở vị trí cũ).</li>
+          <li>Thực hành xóa tạm <code>GhiChuQuanTrong.txt</code> (Delete → Recycle Bin), xóa vĩnh viễn <code>DiChuyen.txt</code> (<code>Shift + Delete</code>), và khôi phục (Restore) tệp từ Recycle Bin.</li>
+        </ol>
+
+        <h3>B. Cấu trúc thư mục tối ưu &amp; Quy tắc đặt tên tệp</h3>
+        <p>Từ bài tập nền tảng, mình chuẩn hóa cấu trúc thư mục học tập theo mô hình phân cấp rõ ràng:</p>
+        <pre class="code-block">E:\
+└── HUS_K71A5_KHDL/
+    ├── 01_NhapMonCongNgheSo_AI/
+    │   ├── 01_Slide_BaiGiang/
+    │   ├── 02_BaiTap_ThucHanh/
+    │   │   └── ThucHanh_PhanTueAnh/
+    │   │       ├── GhiChuQuanTrong.txt
+    │   │       └── TaiLieu/
+    │   │           └── GhiChuQuanTrong.txt
+    │   └── 03_DuAn_Portfolio/
+    └── 02_GiaiTich_DaiSo/</pre>
+
+        <p><strong>Quy tắc đặt tên tệp chuẩn:</strong> <code>[YYYY-MM-DD]_[MonHoc]_[NoiDung]_[HoTen]_[vX].[ext]</code></p>
+        <ul>
+          <li><strong>Không dấu, không khoảng trắng:</strong> Dùng dấu gạch dưới <code>_</code> hoặc CamelCase (ví dụ: <code>2025-10-18_NMCN_Bai1_PhanTueAnh_v1.docx</code>) để tương thích tốt với dòng lệnh (CLI), Python và Git.</li>
+          <li><strong>Đánh số thứ tự thư mục (<code>01_</code>, <code>02_</code>):</strong> Giúp thư mục luôn hiển thị đúng trình tự logic thay vì nhảy theo bảng chữ cái.</li>
+          <li><strong>Quản lý phiên bản (<code>v1</code>, <code>v2</code>, <code>vFinal</code>):</strong> Tránh ghi đè mất dữ liệu cũ khi chỉnh sửa nhiều lần.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="sec-3">
+      <h2 class="section-title"><span class="section-num">3</span> Sản phẩm &amp; Minh chứng thực hành</h2>
+      <div class="card">
+        <div class="gallery">
+          <figure class="evidence">
+            <img src="assets/images/bai1/img_01.png" alt="Truy cập ổ đĩa E và tạo thư mục thực hành" />
+            <figcaption>Hình 1.1: Truy cập ổ đĩa dữ liệu E:\ trên File Explorer.</figcaption>
+          </figure>
+          <figure class="evidence">
+            <img src="assets/images/bai1/img_06.png" alt="Tạo tệp GhiChu.txt và đổi tên thành GhiChuQuanTrong.txt" />
+            <figcaption>Hình 1.2: Tạo tệp văn bản và thực hiện đổi tên tệp.</figcaption>
+          </figure>
+          <figure class="evidence">
+            <img src="assets/images/bai1/img_11.png" alt="Tạo thư mục con TaiLieu và sao chép tệp" />
+            <figcaption>Hình 1.3: Sao chép (Copy &amp; Paste) tệp vào thư mục con TaiLieu.</figcaption>
+          </figure>
+          <figure class="evidence">
+            <img src="assets/images/bai1/img_20.png" alt="Di chuyển tệp DiChuyen.txt bằng Cut & Paste" />
+            <figcaption>Hình 1.4: Di chuyển (Cut &amp; Paste) tệp DiChuyen.txt sang thư mục TaiLieu.</figcaption>
+          </figure>
+          <figure class="evidence">
+            <img src="assets/images/bai1/img_24.png" alt="Xóa tạm và xóa vĩnh viễn tệp tin" />
+            <figcaption>Hình 1.5: Xóa tạm vào Recycle Bin và cảnh báo xóa vĩnh viễn (Shift + Delete).</figcaption>
+          </figure>
+          <figure class="evidence">
+            <img src="assets/images/bai1/img_29.png" alt="Khôi phục tệp GhiChuQuanTrong.txt từ Recycle Bin" />
+            <figcaption>Hình 1.6: Khôi phục (Restore) tệp GhiChuQuanTrong.txt từ Recycle Bin về vị trí cũ.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sec-4">
+      <h2 class="section-title"><span class="section-num">4</span> Phân tích &amp; Đánh giá hiệu quả</h2>
+      <div class="card prose">
+        <ul>
+          <li><strong>Phân biệt rõ bản chất thao tác:</strong> Việc thực hành song song <em>Copy</em> (tạo bản sao độc lập) và <em>Cut</em> (chuyển con trỏ lưu trữ), cũng như <em>Delete</em> (có thể khôi phục) và <em>Shift + Delete</em> (xóa vĩnh viễn) giúp tránh các sự cố mất dữ liệu đáng tiếc.</li>
+          <li><strong>Lưu trữ tách biệt khỏi ổ hệ thống (<code>C:\</code>):</strong> Đặt thư mục học tập tại ổ <code>E:\</code> là thói quen kỹ thuật tốt giúp bảo toàn dữ liệu khi hệ điều hành gặp sự cố.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="sec-5">
+      <h2 class="section-title"><span class="section-num">5</span> Ứng dụng vào ngành Khoa học dữ liệu</h2>
+      <div class="card prose">
+        <p>
+          Trong công việc của một <strong>Data Engineer / AI Engineer</strong>, quản lý tệp và thư mục khoa học là kỹ năng sống còn: một dự án KHDL chuẩn (như cấu trúc <em>Cookiecutter Data Science</em>) luôn tách biệt rõ <code>data/raw</code>, <code>data/processed</code>, <code>notebooks/</code>, <code>src/</code> và <code>reports/</code>. Quy tắc đặt tên không dấu, không khoảng trắng cũng giúp tránh lỗi đường dẫn khi viết script Python hoặc đồng bộ lên GitHub.
+        </p>
+      </div>
+    </section>
+
+    <div class="callout callout-ai">
+      <div class="callout-title">Tuyên bố sử dụng AI (AI Disclosure) &amp; Tài liệu tham khảo (APA 7)</div>
+      <p style="font-size:0.9rem; margin-bottom:0.5rem;">
+        <strong>AI Disclosure:</strong> Toàn bộ thao tác thực hành và ảnh chụp màn hình được thực hiện trực tiếp trên máy tính cá nhân của tác giả (không sử dụng AI tạo sinh).
+      </p>
+      <p style="font-size:0.88rem; color:var(--text-muted); margin:0;">
+        <strong>Tài liệu tham khảo:</strong> Microsoft. (2024). <em>Find and open File Explorer in Windows</em>. Microsoft Support. https://support.microsoft.com/en-us/windows
+      </p>
+    </div>
+
+    <div class="page-nav">
+      <a href="projects.html" class="btn btn-outline">← Danh sách Dự án</a>
+      <a href="bai-2.html" class="btn btn-primary">Tiếp theo: Bài 2 →</a>
+    </div>
+  </main>
+
+  <footer class="mega-footer">
+    <div class="mega-footer-inner">
+      <div class="mega-footer-grid">
+        <div>
+          <div class="mega-col-title">Sitemap</div>
+          <ul class="mega-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="projects.html">Dự án (06 bài)</a></li>
+            <li><a href="summary.html">Tổng kết</a></li>
+            <li><a href="bai-6.html">Infographic &amp; AI Ethics</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="mega-col-title">Details</div>
+          <ul class="mega-links">
+            <li>Phan Tuệ Anh · MSSV: 26000285</li>
+            <li>Lớp K71A5 Khoa học dữ liệu</li>
+            <li>ĐH Khoa học Tự nhiên (HUS - ĐHQGHN)</li>
+            <li>Gia Lâm, Hà Nội, Việt Nam</li>
+          </ul>
+        </div>
+        <div>
+          <div class="mega-col-title">Connect</div>
+          <ul class="mega-links">
+            <li><a href="mailto:26000285@hus.edu.vn">26000285@hus.edu.vn ↗</a></li>
+            <li><a href="mailto:tueanh96207@gmail.com">tueanh96207@gmail.com ↗</a></li>
+            <li><a href="tel:0339466340">0339466340 ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mega-bottom">
+        <div class="footer-inner">
+          <img class="footer-logo" src="assets/images/hus-logo.png" alt="Logo HUS" />
+          <span>© 2026 PHAN TUỆ ANH</span>
+        </div>
+        <span>K71A5 KHOA HỌC DỮ LIỆU</span>
+        <span>HUS - ĐHQGHN · DIGITAL PORTFOLIO</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

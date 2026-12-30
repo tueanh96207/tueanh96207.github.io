@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 6: Sử dụng AI có trách nhiệm - Phan Tuệ Anh</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/main.js"></script>
+</head>
+<body id="top">
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">TA</span>
+        <span>Phan Tuệ Anh · Portfolio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Giới thiệu</a>
+        <a href="projects.html" class="active">Dự án (6 bài)</a>
+        <a href="summary.html">Tổng kết</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn btn-outline btn-sm" type="button">Light</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="projects.html">Dự án</a> / Bài 6 · Mục 6.4</div>
+
+    <section class="hero" style="padding:2rem 2.25rem;">
+      <span class="hero-tag">Bài 6 · Mục 6.4 · An toàn và liêm chính học thuật trong môi trường số</span>
+      <h1>Sử dụng AI có trách nhiệm trong học tập và nghiên cứu</h1>
+      <p class="hero-sub" style="margin-bottom:0;">
+        Nghiên cứu so sánh chính sách AI trong giáo dục đại học, thực hành xây dựng lộ trình IELTS 6.5+ có kiểm chứng chéo, đúc kết <strong>6 nguyên tắc cá nhân</strong> và thiết kế <strong>Infographic Mô hình Đèn Giao Thông</strong>.
+      </p>
+      <div style="margin-top:1.15rem; display:flex; gap:0.65rem; flex-wrap:wrap;">
+        <a href="assets/files/bai-6-ai-co-trach-nhiem.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Mở tệp PDF gốc Bài 6 ↗</a>
+      </div>
+    </section>
+
+    <nav class="quick-jump" aria-label="Mục lục nhanh">
+      <span class="quick-jump-label">Mục lục:</span>
+      <a href="#sec-1">1. Mục tiêu</a>
+      <a href="#sec-2">2. Quy trình</a>
+      <a href="#sec-3">3. Sản phẩm &amp; Minh chứng</a>
+      <a href="#sec-4">4. Phân tích</a>
+      <a href="#sec-5">5. Ứng dụng KHDL</a>
+    </nav>
+
+    <section class="section" id="sec-1">
+      <h2 class="section-title"><span class="section-num">1</span> Mục tiêu bài tập</h2>
+      <div class="card prose">
+        <ul>
+          <li>Phân tích và so sánh cách tiếp cận chính sách AI giữa các mô hình giáo dục đại học (HUST, RMIT và mô hình truyền thống).</li>
+          <li>Thực hành một nhiệm vụ học tập thực tế (lập lộ trình tự ôn IELTS 6.5+ trong 6 tháng) có sự hỗ trợ của AI nhưng áp dụng quy trình <strong>đánh giá phản biện và kiểm chứng chéo</strong>.</li>
+          <li>Xây dựng bộ nguyên tắc cá nhân và sản phẩm truyền thông trực quan về sử dụng AI có trách nhiệm.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="sec-2">
+      <h2 class="section-title"><span class="section-num">2</span> Nghiên cứu chính sách AI &amp; Thực hành kiểm chứng</h2>
+      <div class="card prose">
+        <h3>A. So sánh chính sách AI trong giáo dục đại học</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tiêu chí</th>
+                <th>ĐH Bách khoa Hà Nội (HUST)</th>
+                <th>ĐH RMIT Việt Nam</th>
+                <th>Mô hình Truyền thống</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Mức độ chấp nhận</strong></td>
+                <td>Thích ứng có kiểm soát: khuyến khích dùng cho coding, tra cứu nhưng kiểm soát chặt đầu ra và bắt buộc công khai.</td>
+                <td>Tích hợp sâu: hướng dẫn chi tiết từng bước, quy định trích dẫn AI theo APA/Harvard ngay trong rubric.</td>
+                <td>Hạn chế/Cấm đoán vì lo ngại gian lận và mất tư duy nền tảng.</td>
+              </tr>
+              <tr>
+                <td><strong>Trọng tâm quản lý</strong></td>
+                <td>Tính chính xác kỹ thuật và tư duy logic sau khi dùng AI.</td>
+                <td>Quy trình minh bạch và đạo đức bản quyền.</td>
+                <td>Ngăn chặn hành vi gian lận thi cử.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>B. Thực hành &amp; Kiểm chứng chéo (Lộ trình IELTS 6.5+ trong 6 tháng)</h3>
+        <ul>
+          <li><strong>Cải tiến Prompt (2 vòng lặp):</strong> Chuyển từ câu hỏi chung chung sang nhập vai giáo viên IELTS 10 năm kinh nghiệm, chia 3 giai đoạn (Nền tảng – Tăng tốc – Luyện đề), yêu cầu sách Cambridge và cảnh báo lỗi Writing thường gặp của người Việt.</li>
+          <li><strong>Phát hiện hạn chế &amp; Điều chỉnh thực tế:</strong> AI gợi ý một số sách cũ (trước 2010) và lịch học 4–5 tiếng/ngày không khả thi với lịch học chính khóa của sinh viên <strong>ĐH Khoa học Tự nhiên (HUS)</strong>. Mình đã rút gọn xuống <strong>2 tiếng/ngày (Deep Work)</strong>, cập nhật lên <em>Cambridge IELTS 19</em> &amp; <em>Mindset for IELTS</em> sau khi đối chiếu trên Google Books, và tích hợp đọc tài liệu chuyên ngành Khoa học dữ liệu bằng tiếng Anh.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="sec-3">
+      <h2 class="section-title"><span class="section-num">3</span> Sản phẩm: Bộ 6 nguyên tắc cá nhân &amp; Infographic Đèn Giao Thông</h2>
+      <div class="card prose">
+        <h3>A. Bộ 06 nguyên tắc sử dụng AI có trách nhiệm của Phan Tuệ Anh</h3>
+        <ol>
+          <li><strong>Người cầm lái (Pilot–Copilot):</strong> Bản thân là người quyết định lộ trình và tư duy chính; AI chỉ là trợ lý gợi ý.</li>
+          <li><strong>Hiểu mới dùng (Comprehension First):</strong> Chỉ dùng từ vựng, cấu trúc hoặc đoạn mã sau khi đã tra cứu và hiểu rõ bản chất.</li>
+          <li><strong>Kiểm chứng chéo (Zero Trust):</strong> Mọi kiến thức, số liệu từ AI đều phải đối chiếu lại với giáo trình chính thống hoặc nguồn uy tín.</li>
+          <li><strong>Chống lười biếng tư duy:</strong> Tự viết nháp/giải bài ít nhất 30 phút trước khi dùng AI phản biện; tuyệt đối không để AI làm hộ từ trang trắng.</li>
+          <li><strong>Bảo mật thông tin:</strong> Không nhập dữ liệu cá nhân nhạy cảm hoặc tài liệu nội bộ vào prompt.</li>
+          <li><strong>Minh bạch (Transparency):</strong> Luôn trích dẫn và khai báo rõ ràng (AI Disclosure) khi có sự hỗ trợ của AI.</li>
+        </ol>
+
+        <h3 style="margin-top:1.5rem;">B. Infographic: AI &amp; HỌC TẬP - NGƯỜI THẦY HAY KẺ LƯỜI BIẾNG?</h3>
+        <div class="traffic-grid">
+          <div class="traffic-card traffic-green">
+            <span class="traffic-badge">ĐÈN XANH · NÊN LÀM (TĂNG TỐC)</span>
+            <ul style="margin:0.5rem 0 0 1.15rem; font-size:0.92rem;">
+              <li>Lên khung lộ trình học tập &amp; ôn thi.</li>
+              <li>Giải thích ngữ pháp, khái niệm khó.</li>
+              <li>Brainstorm ý tưởng cho Speaking / Dự án.</li>
+              <li>Kiểm tra lỗi ngữ pháp (Grammar Check).</li>
+            </ul>
+          </div>
+          <div class="traffic-card traffic-yellow">
+            <span class="traffic-badge">ĐÈN VÀNG · CẨN TRỌNG (GIẢM TỐC)</span>
+            <ul style="margin:0.5rem 0 0 1.15rem; font-size:0.92rem;">
+              <li>Bài mẫu (Sample) của AI thường khô khan (robotic tone).</li>
+              <li>Chỉ tham khảo cấu trúc lập luận, không sao chép văn phong.</li>
+              <li>Luôn kiểm chứng tên sách, số liệu, trích dẫn để tránh ảo giác.</li>
+            </ul>
+          </div>
+          <div class="traffic-card traffic-red">
+            <span class="traffic-badge">ĐÈN ĐỎ · CẤM (DỪNG LẠI)</span>
+            <ul style="margin:0.5rem 0 0 1.15rem; font-size:0.92rem;">
+              <li>Nhờ AI viết hộ toàn bộ bài luận rồi nộp lấy điểm.</li>
+              <li>Tin vào "dự đoán đề thi" thiếu căn cứ.</li>
+              <li>Dùng số liệu bịa đặt (hallucinated data) không kiểm chứng.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="slogan-box">
+          "Use AI to improve your mind, not to replace your brain."<br />
+          <span style="font-size:0.88rem; font-weight:500; opacity:0.92;">(Dùng AI để nâng cao năng lực của bạn, đừng dùng để thay thế bộ não)</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sec-4">
+      <h2 class="section-title"><span class="section-num">4</span> Phân tích đạo đức học thuật</h2>
+      <div class="card prose">
+        <ul>
+          <li><strong>Ranh giới Hỗ trợ hợp lý (Scaffolding) vs Gian lận (Cheating):</strong> Dùng AI như gia sư giải thích khái niệm là hợp lý; để AI làm hộ toàn bộ bài làm triệt tiêu <em>productive struggle</em> (nỗ lực tư duy sinh tri thức), tạo ra năng lực rỗng.</li>
+          <li><strong>Bản quyền &amp; Độ tin cậy:</strong> Tránh yêu cầu AI trích xuất nội dung sách có bản quyền và luôn cảnh giác trước hiện tượng ảo giác trích dẫn (Hallucination).</li>
+          <li><strong>Chống "teo tóp tư duy phản biện":</strong> Giữ thói quen tự sửa lỗi (self-correction) để vững vàng trong phòng thi và công việc thực tế không có AI hỗ trợ.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="sec-5">
+      <h2 class="section-title"><span class="section-num">5</span> Ứng dụng vào ngành Khoa học dữ liệu</h2>
+      <div class="card prose">
+        <p>
+          Với sinh viên <strong>Khoa học dữ liệu</strong> định hướng <strong>Data / AI Engineer</strong>, 6 nguyên tắc trên áp dụng trực tiếp vào lập trình và nghiên cứu: không copy-paste mã nguồn từ AI khi chưa hiểu thuật toán (<em>Comprehension First</em>), không đưa dữ liệu khách hàng/nhạy cảm lên công cụ AI công cộng (<em>Bảo mật thông tin</em>), và luôn kiểm thử (unit test) mọi đoạn code AI gợi ý (<em>Zero Trust</em>).
+        </p>
+      </div>
+    </section>
+
+    <div class="callout callout-ai">
+      <div class="callout-title">Tuyên bố sử dụng AI (AI Disclosure) &amp; Tài liệu tham khảo (APA 7)</div>
+      <p style="font-size:0.9rem; margin-bottom:0.5rem;">
+        <strong>AI Disclosure:</strong> Lộ trình ôn thi IELTS trong Phần II được xây dựng dựa trên khung sườn gợi ý từ <em>ChatGPT (OpenAI)</em> và <em>Google Gemini</em>. Toàn bộ danh sách tài liệu, lịch học thực tế, phân tích chính sách và bộ 6 nguyên tắc cá nhân đã được tác giả tự kiểm chứng và biên soạn.
+      </p>
+      <p style="font-size:0.88rem; color:var(--text-muted); margin:0;">
+        <strong>Tài liệu tham khảo:</strong> OpenAI. (2025). <em>ChatGPT</em> [Large language model]. https://chat.openai.com · Google. (2025). <em>Gemini</em> [Large language model]. https://gemini.google.com · Đại học Bách khoa Hà Nội (HUST). (2024). <em>Quy định về liêm chính học thuật</em>. · RMIT University Vietnam. (2024). <em>Academic integrity and generative AI guidelines</em>.
+      </p>
+    </div>
+
+    <div class="page-nav">
+      <a href="bai-5.html" class="btn btn-outline">← Bài 5</a>
+      <a href="summary.html" class="btn btn-primary">Tiếp theo: Tổng kết →</a>
+    </div>
+  </main>
+
+  <footer class="mega-footer">
+    <div class="mega-footer-inner">
+      <div class="mega-footer-grid">
+        <div>
+          <div class="mega-col-title">Sitemap</div>
+          <ul class="mega-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="projects.html">Dự án (06 bài)</a></li>
+            <li><a href="summary.html">Tổng kết</a></li>
+            <li><a href="bai-6.html">Infographic &amp; AI Ethics</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="mega-col-title">Details</div>
+          <ul class="mega-links">
+            <li>Phan Tuệ Anh · MSSV: 26000285</li>
+            <li>Lớp K71A5 Khoa học dữ liệu</li>
+            <li>ĐH Khoa học Tự nhiên (HUS - ĐHQGHN)</li>
+            <li>Gia Lâm, Hà Nội, Việt Nam</li>
+          </ul>
+        </div>
+        <div>
+          <div class="mega-col-title">Connect</div>
+          <ul class="mega-links">
+            <li><a href="mailto:26000285@hus.edu.vn">26000285@hus.edu.vn ↗</a></li>
+            <li><a href="mailto:tueanh96207@gmail.com">tueanh96207@gmail.com ↗</a></li>
+            <li><a href="tel:0339466340">0339466340 ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mega-bottom">
+        <div class="footer-inner">
+          <img class="footer-logo" src="assets/images/hus-logo.png" alt="Logo HUS" />
+          <span>© 2026 PHAN TUỆ ANH</span>
+        </div>
+        <span>K71A5 KHOA HỌC DỮ LIỆU</span>
+        <span>HUS - ĐHQGHN · DIGITAL PORTFOLIO</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

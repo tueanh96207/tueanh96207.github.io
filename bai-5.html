@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 5: AI tạo sinh sáng tạo nội dung - Phan Tuệ Anh</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/main.js"></script>
+</head>
+<body id="top">
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">TA</span>
+        <span>Phan Tuệ Anh · Portfolio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Giới thiệu</a>
+        <a href="projects.html" class="active">Dự án (6 bài)</a>
+        <a href="summary.html">Tổng kết</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn btn-outline btn-sm" type="button">Light</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="projects.html">Dự án</a> / Bài 5 · Mục 5.4</div>
+
+    <section class="hero" style="padding:2rem 2.25rem;">
+      <span class="hero-tag">Bài 5 · Mục 5.4 · Sáng tạo nội dung số</span>
+      <h1>Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</h1>
+      <p class="hero-sub" style="margin-bottom:1.25rem;">
+        Dự án: <strong>"Ứng dụng AI trong lĩnh vực Ngoại ngữ &amp; Giáo dục"</strong> - kết hợp quy trình <em>Human-in-the-loop</em> giữa <strong>ChatGPT</strong> (nội dung), <strong>Google Gemini</strong> (hình ảnh minh họa) và <strong>Canva Magic Design</strong> (bố cục slide).
+      </p>
+      <a href="https://www.canva.com/design/DAG6AkBCvco/FjHFBaXHpIAFa8t4ej0bJg/edit" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+        Xem sản phẩm Slide hoàn chỉnh trên Canva ↗
+      </a>
+      <div style="margin-top:1.15rem; display:flex; gap:0.65rem; flex-wrap:wrap;">
+        <a href="assets/files/bai-5-ai-sang-tao-noi-dung.docx" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Tải tệp gốc Bài 5 (.DOCX) ↗</a>
+      </div>
+    </section>
+
+    <nav class="quick-jump" aria-label="Mục lục nhanh">
+      <span class="quick-jump-label">Mục lục:</span>
+      <a href="#sec-1">1. Mục tiêu</a>
+      <a href="#sec-2">2. Quy trình</a>
+      <a href="#sec-3">3. Sản phẩm &amp; Minh chứng</a>
+      <a href="#sec-4">4. Phân tích</a>
+      <a href="#sec-5">5. Ứng dụng KHDL</a>
+    </nav>
+
+    <section class="section" id="sec-1">
+      <h2 class="section-title"><span class="section-num">1</span> Mục tiêu bài tập</h2>
+      <div class="card prose">
+        <ul>
+          <li>Xây dựng một bài thuyết trình trực quan, hấp dẫn giới thiệu cách Trí tuệ nhân tạo đang thay đổi việc dạy và học ngoại ngữ.</li>
+          <li>Trải nghiệm và so sánh vai trò của 3 công cụ AI tạo sinh đa phương thức (văn bản – hình ảnh – thiết kế), đồng thời kiểm duyệt và tinh chỉnh bằng tư duy con người.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="sec-2">
+      <h2 class="section-title"><span class="section-num">2</span> Quy trình sáng tạo 3 giai đoạn (Human-in-the-loop)</h2>
+      <div class="card prose">
+        <ol>
+          <li><strong>Giai đoạn 1 - Xây dựng dàn ý với ChatGPT:</strong> Đóng vai <em>chuyên gia giáo dục</em> đề xuất dàn ý 7 slide logic (từ bối cảnh, ứng dụng AI trong ngoại ngữ &amp; giáo dục, lợi ích đến tương lai và câu hỏi thảo luận). Sau đó tác giả tự biên tập lại để tránh văn phong dài dòng.</li>
+          <li><strong>Giai đoạn 2 - Tạo hình ảnh minh họa với Google Gemini:</strong> Thiết kế prompt phong cách nhiếp ảnh chân thực mô tả lớp học ngoại ngữ Việt Nam thập niên 1990 (bảng đen phấn trắng, bàn gỗ cũ, tông màu hoài cổ) để tạo sự đối lập thị giác với lớp học tương lai ứng dụng AI.</li>
+          <li><strong>Giai đoạn 3 - Thiết kế Slide với Canva Magic Design:</strong> Yêu cầu phong cách công nghệ hiện đại, tông xanh dương. Canva tự động trích xuất bảng màu từ ảnh Gemini; tác giả thay thế toàn bộ văn bản giả (placeholder) bằng nội dung đã kiểm chứng và căn chỉnh lại bố cục thị giác.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="sec-3">
+      <h2 class="section-title"><span class="section-num">3</span> Sản phẩm &amp; Minh chứng thực hành</h2>
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tiêu chí so sánh</th>
+                <th>ChatGPT (OpenAI)</th>
+                <th>Google Gemini</th>
+                <th>Canva Magic Design</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Khả năng hiểu Prompt</strong></td>
+                <td>Rất tốt với yêu cầu cấu trúc phức tạp và giọng văn.</td>
+                <td>Tốt trong việc nắm bắt chi tiết mô tả và "vibe" hình ảnh.</td>
+                <td>Khá tốt về phong cách thiết kế và tông màu.</td>
+              </tr>
+              <tr>
+                <td><strong>Chất lượng đầu ra</strong></td>
+                <td>Phong phú, logic nhưng cần biên tập để bớt dài dòng.</td>
+                <td>Hình ảnh sáng tạo; đôi khi có lỗi nhỏ ở chi tiết tay/chữ.</td>
+                <td>Bố cục nền nhanh; cần tinh chỉnh để tránh cảm giác đại trà.</td>
+              </tr>
+              <tr>
+                <td><strong>Vai trò trong dự án</strong></td>
+                <td><strong>Bộ não:</strong> Khung ý tưởng &amp; kịch bản.</td>
+                <td><strong>Họa sĩ:</strong> Trực quan hóa khái niệm.</td>
+                <td><strong>Kiến trúc sư:</strong> Dựng bố cục &amp; hoàn thiện.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="gallery" style="margin-top:1.25rem;">
+          <figure class="evidence">
+            <img src="assets/images/bai5/img_01.jpg" alt="Minh chứng giai đoạn 1 sử dụng ChatGPT tạo dàn ý" />
+            <figcaption>Hình 5.1: Giai đoạn 1 - Xây dựng dàn ý 7 slide với ChatGPT.</figcaption>
+          </figure>
+          <figure class="evidence">
+            <img src="assets/images/bai5/img_02.jpg" alt="Minh chứng giai đoạn 2 tạo ảnh lớp học 1990 bằng Gemini" />
+            <figcaption>Hình 5.2: Giai đoạn 2 - Tạo ảnh minh họa hoài cổ bằng Google Gemini.</figcaption>
+          </figure>
+          <figure class="evidence">
+            <img src="assets/images/bai5/img_03.jpg" alt="Minh chứng hình ảnh đối lập bằng Gemini" />
+            <figcaption>Hình 5.3: Minh họa trực quan hỗ trợ so sánh giáo dục truyền thống &amp; tương lai.</figcaption>
+          </figure>
+          <figure class="evidence">
+            <img src="assets/images/bai5/img_04.jpg" alt="Minh chứng giai đoạn 3 thiết kế trên Canva Magic Design" />
+            <figcaption>Hình 5.4: Giai đoạn 3 - Dựng khung slide trên Canva Magic Design.</figcaption>
+          </figure>
+          <figure class="evidence">
+            <img src="assets/images/bai5/img_05.jpg" alt="Hoàn thiện bài thuyết trình trên Canva" />
+            <figcaption>Hình 5.5: Tinh chỉnh bố cục và nội dung hoàn thiện trên Canva.</figcaption>
+          </figure>
+        </div>
+
+        <div class="callout" style="margin-top:1.25rem;">
+          <div class="callout-title">Video &amp; Sản phẩm hoàn thiện (Xem trực tiếp)</div>
+          <div class="canva-embed">
+            <iframe
+              loading="lazy"
+              src="https://www.youtube.com/embed/skWHvy55lcU"
+              title="Video sản phẩm - Ứng dụng AI trong Ngoại ngữ và Giáo dục"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p style="margin:0; font-size:0.88rem; color:var(--text-muted);">
+            Xem trên YouTube:
+            <a href="https://www.youtube.com/watch?v=skWHvy55lcU" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+            &nbsp;·&nbsp;
+            Xem Slide trên Canva:
+            <a href="https://www.canva.com/design/DAG6AkBCvco/FjHFBaXHpIAFa8t4ej0bJg/edit" target="_blank" rel="noopener noreferrer">Canva ↗</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sec-4">
+      <h2 class="section-title"><span class="section-num">4</span> Đánh giá hiệu quả &amp; Các vấn đề đạo đức</h2>
+      <div class="card prose">
+        <ul>
+          <li><strong>Điểm mạnh của AI:</strong> Giúp vượt qua hội chứng "trang giấy trắng", tăng tốc độ trực quan hóa ý tưởng từ vài giờ xuống vài phút.</li>
+          <li><strong>Hạn chế cần con người kiểm duyệt:</strong> Nội dung thô dễ thiếu chiều sâu cá nhân; hình ảnh có thể chứa lỗi phi logic; chất lượng phụ thuộc chặt chẽ vào vòng lặp tinh chỉnh Prompt.</li>
+          <li><strong>3 cân nhắc đạo đức quan trọng:</strong> (1) <em>Tính xác thực (Hallucination)</em> - bắt buộc kiểm chứng mọi số liệu/nhận định; (2) <em>Bản quyền dữ liệu huấn luyện</em> - minh bạch nguồn gốc ảnh AI; (3) <em>Nguy cơ phụ thuộc quá mức</em> - không để AI làm suy giảm tư duy phản biện của người học.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="sec-5">
+      <h2 class="section-title"><span class="section-num">5</span> Ứng dụng vào ngành Khoa học dữ liệu</h2>
+      <div class="card prose">
+        <p>
+          Một Data Scientist / AI Engineer không chỉ giỏi phân tích dữ liệu mà còn cần kỹ năng <strong>Data Storytelling</strong> (trình bày kết quả thuyết phục cho người không chuyên). Quy trình phối hợp đa công cụ AI (Text + Image + Layout) giúp rút ngắn đáng kể thời gian chuẩn bị báo cáo/slide bảo vệ dự án, để tập trung nhiều hơn vào chất lượng mô hình và phân tích chuyên sâu.
+        </p>
+      </div>
+    </section>
+
+    <div class="callout callout-ai">
+      <div class="callout-title">Tuyên bố sử dụng AI (AI Disclosure) &amp; Tài liệu tham khảo (APA 7)</div>
+      <p style="font-size:0.9rem; margin-bottom:0.5rem;">
+        <strong>AI Disclosure:</strong> Bài thuyết trình sử dụng <em>ChatGPT</em> (gợi ý dàn ý), <em>Google Gemini</em> (tạo ảnh minh họa) và <em>Canva Magic Design</em> (gợi ý bố cục). Toàn bộ nội dung cuối cùng, kiểm chứng thông tin và tinh chỉnh thiết kế do tác giả thực hiện.
+      </p>
+      <p style="font-size:0.88rem; color:var(--text-muted); margin:0;">
+        <strong>Tài liệu tham khảo:</strong> OpenAI. (2025). <em>ChatGPT</em> [Large language model]. https://chat.openai.com · Google. (2025). <em>Gemini</em> [Generative AI]. https://gemini.google.com · Canva. (2025). <em>Magic Design</em>. https://www.canva.com
+      </p>
+    </div>
+
+    <div class="page-nav">
+      <a href="bai-4.html" class="btn btn-outline">← Bài 4</a>
+      <a href="bai-6.html" class="btn btn-primary">Tiếp theo: Bài 6 →</a>
+    </div>
+  </main>
+
+  <footer class="mega-footer">
+    <div class="mega-footer-inner">
+      <div class="mega-footer-grid">
+        <div>
+          <div class="mega-col-title">Sitemap</div>
+          <ul class="mega-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="projects.html">Dự án (06 bài)</a></li>
+            <li><a href="summary.html">Tổng kết</a></li>
+            <li><a href="bai-6.html">Infographic &amp; AI Ethics</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="mega-col-title">Details</div>
+          <ul class="mega-links">
+            <li>Phan Tuệ Anh · MSSV: 26000285</li>
+            <li>Lớp K71A5 Khoa học dữ liệu</li>
+            <li>ĐH Khoa học Tự nhiên (HUS - ĐHQGHN)</li>
+            <li>Gia Lâm, Hà Nội, Việt Nam</li>
+          </ul>
+        </div>
+        <div>
+          <div class="mega-col-title">Connect</div>
+          <ul class="mega-links">
+            <li><a href="mailto:26000285@hus.edu.vn">26000285@hus.edu.vn ↗</a></li>
+            <li><a href="mailto:tueanh96207@gmail.com">tueanh96207@gmail.com ↗</a></li>
+            <li><a href="tel:0339466340">0339466340 ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mega-bottom">
+        <div class="footer-inner">
+          <img class="footer-logo" src="assets/images/hus-logo.png" alt="Logo HUS" />
+          <span>© 2026 PHAN TUỆ ANH</span>
+        </div>
+        <span>K71A5 KHOA HỌC DỮ LIỆU</span>
+        <span>HUS - ĐHQGHN · DIGITAL PORTFOLIO</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 2: Tìm kiếm &amp; đánh giá thông tin học thuật - Phan Tuệ Anh</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/main.js"></script>
+</head>
+<body id="top">
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">TA</span>
+        <span>Phan Tuệ Anh · Portfolio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Giới thiệu</a>
+        <a href="projects.html" class="active">Dự án (6 bài)</a>
+        <a href="summary.html">Tổng kết</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn btn-outline btn-sm" type="button">Light</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="projects.html">Dự án</a> / Bài 2 · Mục 2.4</div>
+
+    <section class="hero" style="padding:2rem 2.25rem;">
+      <span class="hero-tag">Bài 2 · Mục 2.4 · Khai thác dữ liệu và thông tin</span>
+      <h1>Tìm kiếm và đánh giá thông tin học thuật</h1>
+      <p class="hero-sub" style="margin-bottom:0;">
+        Chủ đề nghiên cứu: <strong>"Ứng dụng của Vật lý hạt nhân trong Y học: Chẩn đoán và Điều trị Ung thư"</strong> - áp dụng toán tử tìm kiếm nâng cao và đánh giá độ tin cậy của 15 nguồn học thuật quốc tế &amp; trong nước.
+      </p>
+      <div style="margin-top:1.15rem; display:flex; gap:0.65rem; flex-wrap:wrap;">
+        <a href="assets/files/bai-2-tim-kiem-hoc-thuat.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Mở tệp PDF gốc Bài 2 ↗</a>
+      </div>
+    </section>
+
+    <nav class="quick-jump" aria-label="Mục lục nhanh">
+      <span class="quick-jump-label">Mục lục:</span>
+      <a href="#sec-1">1. Mục tiêu</a>
+      <a href="#sec-2">2. Quy trình</a>
+      <a href="#sec-3">3. Sản phẩm &amp; Minh chứng</a>
+      <a href="#sec-4">4. Phân tích</a>
+      <a href="#sec-5">5. Ứng dụng KHDL</a>
+    </nav>
+
+    <section class="section" id="sec-1">
+      <h2 class="section-title"><span class="section-num">1</span> Mục tiêu bài tập</h2>
+      <div class="card prose">
+        <ul>
+          <li>Xây dựng chiến lược tìm kiếm thông tin học thuật đa nguồn (Google Scholar, IAEA, tạp chí bình duyệt, sách giáo khoa và văn bản pháp quy) bằng các <strong>toán tử tìm kiếm nâng cao</strong>.</li>
+          <li>Tổng hợp tổng quan hai mảng ứng dụng chính: <strong>Chẩn đoán hình ảnh hạt nhân (PET/SPECT)</strong> và <strong>Xạ trị ung thư (EBRT, Brachytherapy, IMRT, Gamma Knife)</strong>.</li>
+          <li>Phân tích ưu/nhược điểm và độ tin cậy của 15 nguồn tin khác nhau, chuẩn hóa danh mục tài liệu tham khảo theo <strong>APA 7</strong>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="sec-2">
+      <h2 class="section-title"><span class="section-num">2</span> Quy trình tìm kiếm bằng toán tử nâng cao</h2>
+      <div class="card prose">
+        <p>Thay vì tìm kiếm bằng từ khóa đơn lẻ gây nhiễu, mình sử dụng kết hợp các toán tử Boolean (<code>AND</code>, <code>OR</code>), dấu ngoặc kép cụm từ chính xác (<code>"..."</code>), giới hạn tên miền (<code>site:</code>) và định dạng tệp (<code>filetype:</code>):</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mục tiêu tìm kiếm</th>
+                <th>Câu lệnh toán tử nâng cao đã sử dụng</th>
+                <th>Cơ sở dữ liệu / Công cụ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Bài báo bình duyệt mới về dược chất phóng xạ</td>
+                <td><code>"radiopharmaceuticals" AND "cancer theranostics"</code> (lọc từ năm 2020)</td>
+                <td>Google Scholar</td>
+              </tr>
+              <tr>
+                <td>So sánh kỹ thuật PET/CT và SPECT</td>
+                <td><code>("PET/CT" OR "SPECT") AND "oncology" "nuclear medicine"</code></td>
+                <td>Google Scholar</td>
+              </tr>
+              <tr>
+                <td>Sổ tay chuẩn của tổ chức quốc tế (PDF)</td>
+                <td><code>site:iaea.org "Nuclear Medicine Physics" filetype:pdf</code></td>
+                <td>Google Search / IAEA</td>
+              </tr>
+              <tr>
+                <td>Nghiên cứu thực tiễn &amp; pháp quy tại Việt Nam</td>
+                <td><code>site:varans.gov.vn "an toàn bức xạ"</code> và <code>"PET/CT" "Bệnh viện Bạch Mai"</code></td>
+                <td>Google Search / Tạp chí Y học VN</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sec-3">
+      <h2 class="section-title"><span class="section-num">3</span> Sản phẩm: Bảng đánh giá độ tin cậy 15 nguồn thông tin</h2>
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Nguồn tham khảo (Tên, tác giả, năm)</th>
+                <th>Loại nguồn</th>
+                <th>Đánh giá độ tin cậy (Ưu &amp; Nhược điểm)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Baily, J. et al. (2021). <em>The Physics of Radiation Therapy</em> (8th ed.).</td><td>Sách giáo khoa</td><td><strong>Ưu:</strong> Kiến thức nền tảng, hệ thống, NXB học thuật uy tín. <strong>Nhược:</strong> Ít cập nhật công nghệ mới nhất bằng bài báo.</td></tr>
+              <tr><td>2</td><td>Townsend, D. W. (2008). Positron emission tomography/computed tomography. <em>J. Nucl. Med.</em></td><td>Bài báo khoa học</td><td><strong>Ưu:</strong> Tạp chí bình duyệt hàng đầu, tác giả tiên phong PET/CT, trích dẫn cao. <strong>Nhược:</strong> Xuất bản năm 2008.</td></tr>
+              <tr><td>3</td><td>IAEA. (2022). <em>Nuclear Medicine Physics: A Handbook for Teachers and Students</em>.</td><td>Tổ chức quốc tế</td><td><strong>Ưu:</strong> Độ tin cậy rất cao, miễn phí, cấu trúc giáo dục dễ hiểu. <strong>Nhược:</strong> Mang tính tổng quan, ít đi sâu nghiên cứu hẹp.</td></tr>
+              <tr><td>4</td><td>Sharma, R. et al. (2023). Recent Advances in Radiopharmaceuticals for Cancer Theranostics. <em>Molecules</em>.</td><td>Bài báo khoa học</td><td><strong>Ưu:</strong> Rất cập nhật (2023), tạp chí bình duyệt, mở ra xu hướng tương lai. <strong>Nhược:</strong> Đòi hỏi nền tảng Hóa–Sinh.</td></tr>
+              <tr><td>5</td><td>World Nuclear Association. <em>Radioisotopes in Medicine</em>.</td><td>Website ngành</td><td><strong>Ưu:</strong> Dễ hiểu, số liệu tổng quan tốt cho nhập môn. <strong>Nhược:</strong> Không phải nguồn hàn lâm để trích dẫn luận điểm sâu.</td></tr>
+              <tr><td>6</td><td>Lê Văn Luyện. (2018). <em>Vật lý Lò phản ứng hạt nhân</em>. NXB KH&amp;KT.</td><td>Sách chuyên khảo</td><td><strong>Ưu:</strong> Nguồn tiếng Việt uy tín giúp nắm thuật ngữ. <strong>Nhược:</strong> Chỉ một số chương liên quan đồng vị phóng xạ y tế.</td></tr>
+              <tr><td>7</td><td>Cherry, S. R., Sorenson, J. A., &amp; Phelps, M. E. (2012). <em>Physics in Nuclear Medicine</em> (4th ed.).</td><td>Sách giáo khoa</td><td><strong>Ưu:</strong> Sách "kinh điển", bao quát toàn bộ vật lý y học hạt nhân. <strong>Nhược:</strong> Độ khó cao, một số chương hơi cũ.</td></tr>
+              <tr><td>8</td><td>Haberkorn, U. et al. (2020). PSMA-Targeted Radioligand Therapy... <em>J. Nucl. Med.</em></td><td>Bài báo khoa học</td><td><strong>Ưu:</strong> Kết quả lâm sàng thực tiễn, tạp chí uy tín. <strong>Nhược:</strong> Phạm vi hẹp (chỉ 1 loại ung thư tuyến tiền liệt).</td></tr>
+              <tr><td>9</td><td>Google Scholar Profile của Dr. Michael E. Phelps (người phát minh PET).</td><td>CSDL học thuật</td><td><strong>Ưu:</strong> Truy cập trực tiếp công trình gốc của nhà khoa học đầu ngành. <strong>Nhược:</strong> Là công cụ tìm kiếm, cần đánh giá từng bài riêng.</td></tr>
+              <tr><td>10</td><td>Verburg, F. A. et al. (2022). The EANM procedure guidelines for radioiodine therapy... <em>EJNMMI</em>.</td><td>Bài báo hướng dẫn</td><td><strong>Ưu:</strong> Hướng dẫn lâm sàng chính thức của Hiệp hội Y học hạt nhân Châu Âu. <strong>Nhược:</strong> Ít phân tích sâu về vật lý thuần túy.</td></tr>
+              <tr><td>11</td><td>Rahmim, A., &amp; Zaidi, H. (2008). PET versus SPECT: strengths, limitations and challenges.</td><td>Bài báo khoa học</td><td><strong>Ưu:</strong> So sánh trực tiếp 2 công nghệ quan trọng, cấu trúc rõ ràng. <strong>Nhược:</strong> Yếu tố thời gian (2008).</td></tr>
+              <tr><td>12</td><td>Khóa học <em>Medical Radiation Physics</em> trên Coursera.</td><td>Nguồn Internet</td><td><strong>Ưu:</strong> Trực quan, dễ tiếp thu, giảng viên ĐH lớn. <strong>Nhược:</strong> Thiếu tính hàn lâm để trích dẫn chính thức.</td></tr>
+              <tr><td>13</td><td>Mai Trọng Khoa. (2015). <em>Y học hạt nhân</em>. NXB Y học.</td><td>Sách giáo khoa</td><td><strong>Ưu:</strong> Giáo trình chuẩn hóa thuật ngữ tiếng Việt tại Việt Nam. <strong>Nhược:</strong> Xuất bản 2015, chưa cập nhật kỹ thuật mới sau đó.</td></tr>
+              <tr><td>14</td><td>Trần Đình Toàn &amp; cs. (2020). Ứng dụng PET/CT 18F-FDG tại BV Bạch Mai. <em>Tạp chí Y học VN</em>.</td><td>Bài báo trong nước</td><td><strong>Ưu:</strong> Dữ liệu thực tiễn tại Việt Nam, đã qua bình duyệt. <strong>Nhược:</strong> Phạm vi hẹp (ung thư thực quản).</td></tr>
+              <tr><td>15</td><td>Cục An toàn bức xạ và hạt nhân (VARANS). <em>Văn bản pháp quy</em>.</td><td>Website chính phủ</td><td><strong>Ưu:</strong> Tính pháp lý cao nhất tại Việt Nam về an toàn bức xạ. <strong>Nhược:</strong> Thiên về quản lý/pháp luật, không đi sâu khoa học.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sec-4">
+      <h2 class="section-title"><span class="section-num">4</span> Phân tích &amp; Đánh giá kết quả</h2>
+      <div class="card prose">
+        <p>
+          Mỗi loại nguồn thông tin đóng một vai trò khác nhau trong tháp tri thức học thuật:
+        </p>
+        <ul>
+          <li><strong>Sách giáo khoa &amp; Tài liệu IAEA (Nguồn 1, 3, 7, 13):</strong> Đóng vai trò nền tảng vững chắc, phù hợp để sinh viên năm nhất hệ thống hóa khái niệm và thuật ngữ chuẩn (cả tiếng Anh và tiếng Việt).</li>
+          <li><strong>Bài báo bình duyệt (Nguồn 2, 4, 8, 10, 11, 14):</strong> Có giá trị cao nhất về tính cập nhật và chiều sâu (đặc biệt xu hướng <em>Theranostics</em> kết hợp chẩn đoán và điều trị ở nguồn 4).</li>
+          <li><strong>Nguồn web/MOOC &amp; Pháp quy (Nguồn 5, 12, 15):</strong> Dùng để nắm tổng quan nhanh hoặc đối chiếu quy định pháp lý, <strong>không</strong> dùng làm trích dẫn khoa học chính cho luận điểm chuyên sâu.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="sec-5">
+      <h2 class="section-title"><span class="section-num">5</span> Ứng dụng vào ngành Khoa học dữ liệu</h2>
+      <div class="card prose">
+        <p>
+          Trong Khoa học dữ liệu, bước <em>Literature Review</em> (tổng quan tài liệu) trước khi chọn mô hình Machine Learning hoặc thiết kế kiến trúc hệ thống đòi hỏi kỹ năng lọc nhiễu cực tốt. Việc sử dụng toán tử tìm kiếm trên Google Scholar/arXiv và phân tầng độ tin cậy nguồn tin giúp mình nhanh chóng tiếp cận các bài báo gốc (benchmark papers) thay vì bị dẫn dắt bởi các bài blog thiếu kiểm chứng.
+        </p>
+      </div>
+    </section>
+
+    <div class="callout callout-ai">
+      <div class="callout-title">Tuyên bố sử dụng AI (AI Disclosure) &amp; Danh mục 15 Tài liệu tham khảo (APA 7)</div>
+      <p style="font-size:0.9rem; margin-bottom:0.75rem;">
+        <strong>AI Disclosure:</strong> Quá trình tìm kiếm, chọn lọc và đánh giá 15 nguồn tin do tác giả tự thực hiện trên Google Scholar, IAEA và các cổng thông tin chính thống. Danh mục trích dẫn dưới đây đã được chuẩn hóa đồng bộ đủ 15/15 nguồn theo chuẩn APA 7.
+      </p>
+      <details class="disclosure"><summary>Xem danh mục 15 Tài liệu tham khảo (APA 7)</summary><ol style="font-size:0.84rem; color:var(--text-muted); margin-left:1.25rem; line-height:1.55;">
+        <li>Baily, J., Johnson, T., &amp; Williams, M. (2021). <em>The physics of radiation therapy</em> (8th ed.). Wolters Kluwer.</li>
+        <li>Cherry, S. R., Sorenson, J. A., &amp; Phelps, M. E. (2012). <em>Physics in nuclear medicine</em> (4th ed.). Elsevier Saunders.</li>
+        <li>Coursera. (n.d.). <em>Medical Radiation Physics</em> [Online course]. https://www.coursera.org</li>
+        <li>Cục An toàn bức xạ và hạt nhân (VARANS). (n.d.). <em>Văn bản pháp quy</em>. https://varans.gov.vn/van-ban-phap-quy</li>
+        <li>Haberkorn, U., Eder, M., Kopka, K., Babich, J. W., &amp; Giesel, F. L. (2020). PSMA-targeted radioligand therapy in metastatic castration-resistant prostate cancer. <em>Journal of Nuclear Medicine</em>, 61(Suppl. 2), 145S–152S.</li>
+        <li>International Atomic Energy Agency. (2022). <em>Nuclear medicine physics: A handbook for teachers and students</em>. IAEA Publications.</li>
+        <li>Lê, V. L. (2018). <em>Vật lý lò phản ứng hạt nhân</em>. Nhà xuất bản Khoa học và Kỹ thuật.</li>
+        <li>Mai, T. K. (2015). <em>Y học hạt nhân</em>. Nhà xuất bản Y học.</li>
+        <li>Phelps, M. E. (n.d.). <em>Google Scholar profile</em>. Google Scholar. https://scholar.google.com</li>
+        <li>Rahmim, A., &amp; Zaidi, H. (2008). PET versus SPECT: Strengths, limitations and challenges. <em>Nuclear Medicine Communications</em>, 29(3), 193–207.</li>
+        <li>Sharma, R., Kumar, V., &amp; Singh, B. (2023). Recent advances in radiopharmaceuticals for cancer theranostics. <em>Molecules</em>, 28(5), 2235.</li>
+        <li>Townsend, D. W. (2008). Positron emission tomography/computed tomography. <em>Journal of Nuclear Medicine</em>, 49(10), 1641–1655.</li>
+        <li>Trần, Đ. T., Nguyễn, T. H., &amp; Hoàng, V. H. (2020). Kết quả bước đầu ứng dụng kỹ thuật PET/CT với 18F-FDG trong chẩn đoán ung thư thực quản tại Bệnh viện Bạch Mai. <em>Tạp chí Y học Việt Nam</em>, 495(2), 112–117.</li>
+        <li>Verburg, F. A., Flux, G., Giovanella, L., Luster, M., &amp; Vrachimis, A. (2022). The EANM procedure guidelines for radioiodine therapy of differentiated thyroid cancer. <em>European Journal of Nuclear Medicine and Molecular Imaging</em>, 49(12), 3869–3886.</li>
+        <li>World Nuclear Association. (n.d.). <em>Radioisotopes in medicine</em>. https://world-nuclear.org</li>
+      </ol></details>
+    </div>
+
+    <div class="page-nav">
+      <a href="bai-1.html" class="btn btn-outline">← Bài 1</a>
+      <a href="bai-3.html" class="btn btn-primary">Tiếp theo: Bài 3 →</a>
+    </div>
+  </main>
+
+  <footer class="mega-footer">
+    <div class="mega-footer-inner">
+      <div class="mega-footer-grid">
+        <div>
+          <div class="mega-col-title">Sitemap</div>
+          <ul class="mega-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="projects.html">Dự án (06 bài)</a></li>
+            <li><a href="summary.html">Tổng kết</a></li>
+            <li><a href="bai-6.html">Infographic &amp; AI Ethics</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="mega-col-title">Details</div>
+          <ul class="mega-links">
+            <li>Phan Tuệ Anh · MSSV: 26000285</li>
+            <li>Lớp K71A5 Khoa học dữ liệu</li>
+            <li>ĐH Khoa học Tự nhiên (HUS - ĐHQGHN)</li>
+            <li>Gia Lâm, Hà Nội, Việt Nam</li>
+          </ul>
+        </div>
+        <div>
+          <div class="mega-col-title">Connect</div>
+          <ul class="mega-links">
+            <li><a href="mailto:26000285@hus.edu.vn">26000285@hus.edu.vn ↗</a></li>
+            <li><a href="mailto:tueanh96207@gmail.com">tueanh96207@gmail.com ↗</a></li>
+            <li><a href="tel:0339466340">0339466340 ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mega-bottom">
+        <div class="footer-inner">
+          <img class="footer-logo" src="assets/images/hus-logo.png" alt="Logo HUS" />
+          <span>© 2026 PHAN TUỆ ANH</span>
+        </div>
+        <span>K71A5 KHOA HỌC DỮ LIỆU</span>
+        <span>HUS - ĐHQGHN · DIGITAL PORTFOLIO</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

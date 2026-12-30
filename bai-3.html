@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 3: Viết Prompt hiệu quả - Phan Tuệ Anh</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/main.js"></script>
+</head>
+<body id="top">
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">TA</span>
+        <span>Phan Tuệ Anh · Portfolio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Giới thiệu</a>
+        <a href="projects.html" class="active">Dự án (6 bài)</a>
+        <a href="summary.html">Tổng kết</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn btn-outline btn-sm" type="button">Light</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="projects.html">Dự án</a> / Bài 3 · Mục 3.4</div>
+
+    <section class="hero" style="padding:2rem 2.25rem;">
+      <span class="hero-tag">Bài 3 · Mục 3.4 · Tổng quan về Trí tuệ nhân tạo</span>
+      <h1>Viết Prompt hiệu quả cho các tác vụ học tập</h1>
+      <p class="hero-sub" style="margin-bottom:0;">
+        Thử nghiệm và so sánh 3 cấp độ Prompt (Zero-shot → Structured → Advanced Role-playing &amp; Chain-of-Thought) trên <strong>Gemini 2.5 Pro</strong> cho 3 tác vụ học tập cốt lõi của sinh viên Khoa học dữ liệu.
+      </p>
+      <div style="margin-top:1.15rem; display:flex; gap:0.65rem; flex-wrap:wrap;">
+        <a href="assets/files/bai-3-viet-prompt.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Mở tệp PDF gốc Bài 3 ↗</a>
+      </div>
+    </section>
+
+    <nav class="quick-jump" aria-label="Mục lục nhanh">
+      <span class="quick-jump-label">Mục lục:</span>
+      <a href="#sec-1">1. Mục tiêu</a>
+      <a href="#sec-2">2. Quy trình</a>
+      <a href="#sec-3">3. Sản phẩm &amp; Minh chứng</a>
+      <a href="#sec-4">4. Phân tích</a>
+      <a href="#sec-5">5. Ứng dụng KHDL</a>
+    </nav>
+
+    <section class="section" id="sec-1">
+      <h2 class="section-title"><span class="section-num">1</span> Mục tiêu bài tập</h2>
+      <div class="card prose">
+        <ul>
+          <li>Kiểm chứng mức độ ảnh hưởng của kỹ thuật <strong>Prompt Engineering</strong> lên chất lượng đầu ra của Mô hình Ngôn ngữ Lớn (LLM).</li>
+          <li>Áp dụng vào 3 tác vụ học tập thực tế: (1) <strong>Tóm tắt khái niệm kỹ thuật</strong> (Kiến trúc Medallion), (2) <strong>Giải thích khái niệm Toán học</strong> (Quy tắc L'Hospital), và (3) <strong>Tạo câu hỏi ôn tập</strong> (Ngữ pháp Tiếng Anh nâng cao).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="sec-2">
+      <h2 class="section-title"><span class="section-num">2</span> Quy trình thiết kế &amp; So sánh Prompt (3 cấp độ)</h2>
+      <div class="card prose">
+        <h3>Tác vụ 1: Tóm tắt Kiến trúc Medallion (Data Lakehouse)</h3>
+        <ul>
+          <li><strong>Prompt 1 (Cơ bản / Zero-shot):</strong> <em>"Tóm tắt kiến trúc Medallion"</em> → Kết quả chung chung như từ điển.</li>
+          <li><strong>Prompt 2 (Có cấu trúc / Structured):</strong> Yêu cầu rõ 4 mục (mục đích 3 lớp Bronze–Silver–Gold, phép biến đổi dữ liệu, lợi ích chính) → Kết quả chi tiết, thiên về kỹ thuật.</li>
+          <li><strong>Prompt 3 (Nâng cao / Role-playing + Analogy + Constraints):</strong> Đóng vai <em>Lead Data Engineer</em> trình bày cho <em>BI Analysts mới</em>; dùng phép ẩn dụ (nấu ăn/lọc nước), chèn sơ đồ, trả lời 2 câu hỏi cho mỗi lớp (dữ liệu trông thế nào &amp; ai dùng), kết thúc bằng giá trị <em>Single Source of Truth</em>.</li>
+        </ul>
+
+        <h3>Tác vụ 2: Giải thích Quy tắc L'Hospital (Giải tích 1)</h3>
+        <ul>
+          <li><strong>Prompt 1:</strong> <em>"Quy tắc L'Hospital là gì?"</em> → Thiếu cảnh báo lỗi sai.</li>
+          <li><strong>Prompt 2:</strong> Giải thích cho sinh viên Giải tích 1, nêu dạng vô định, công thức và ví dụ <code>lim(x→0) sin(x)/x</code>.</li>
+          <li><strong>Prompt 3 (Chain-of-Thought + Tutoring):</strong> Đóng vai <em>Gia sư Toán học</em> giải thích theo 5 bước tư duy: (1) Tại sao cần nó, (2) Quy tắc nói gì, (3) <strong>Cảnh báo lỗi nhầm với quy tắc đạo hàm thương (Quotient Rule)</strong>, (4) Điều kiện khả vi &amp; dạng vô định, (5) Ví dụ giải từng bước có kiểm tra điều kiện.</li>
+        </ul>
+
+        <h3>Tác vụ 3: Tạo câu hỏi ôn tập Ngữ pháp Tiếng Anh nâng cao</h3>
+        <p>Tiến hóa từ yêu cầu chung chung sang Prompt định hướng rõ chủ điểm (mệnh đề quan hệ, câu điều kiện, đảo ngữ), đa dạng định dạng (trắc nghiệm, điền từ, viết lại câu) kèm giải thích đáp án chi tiết.</p>
+      </div>
+    </section>
+
+    <section class="section" id="sec-3">
+      <h2 class="section-title"><span class="section-num">3</span> Sản phẩm &amp; Minh chứng đầu ra từ Gemini 2.5 Pro</h2>
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tiêu chí đánh giá</th>
+                <th>Prompt 1 (Cơ bản)</th>
+                <th>Prompt 2 (Chi tiết)</th>
+                <th>Prompt 3 (Nâng cao)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Đối tượng (Audience)</strong></td><td>Chung chung, bất kỳ ai</td><td>Kỹ thuật (Engineers)</td><td>Cụ thể: BI Analysts mới / SV Giải tích</td></tr>
+              <tr><td><strong>Tông giọng (Tone)</strong></td><td>Thông tin, trung lập</td><td>Kỹ thuật, trang trọng</td><td>Chuyên nghiệp, thân thiện (Role-playing)</td></tr>
+              <tr><td><strong>Trọng tâm (Focus)</strong></td><td>Định nghĩa (Cái gì?)</td><td>Cơ chế (Làm thế nào?)</td><td>Giá trị &amp; Tư duy (Tại sao? Ai dùng? Tránh lỗi gì?)</td></tr>
+              <tr><td><strong>Sáng tạo / Ẩn dụ</strong></td><td>Thấp</td><td>Trung bình</td><td>Cao (Ẩn dụ trực quan, sơ đồ, Chain-of-Thought)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="gallery" style="margin-top:1.25rem;">
+          <figure class="evidence">
+            <img src="assets/images/bai3/img-001.png" alt="Output Gemini 2.5 Pro cho Tác vụ 1 - Kiến trúc Medallion" />
+            <figcaption>Hình 3.1: Minh chứng kết quả đầu ra trên Gemini 2.5 Pro cho Tác vụ 1 (Kiến trúc Medallion).</figcaption>
+          </figure>
+          <figure class="evidence">
+            <img src="assets/images/bai3/img-005.png" alt="Output Gemini 2.5 Pro cho Prompt 3 nâng cao" />
+            <figcaption>Hình 3.2: Minh chứng đầu ra Prompt 3 (Role-playing + Phép ẩn dụ + Sơ đồ cấu trúc).</figcaption>
+          </figure>
+          <figure class="evidence">
+            <img src="assets/images/bai3/img-012.png" alt="Output Gemini 2.5 Pro cho Tác vụ 2 - Quy tắc L'Hospital" />
+            <figcaption>Hình 3.3: Minh chứng đầu ra Tác vụ 2 (Giải thích Quy tắc L'Hospital theo Chain-of-Thought).</figcaption>
+          </figure>
+          <figure class="evidence">
+            <img src="assets/images/bai3/img-023.png" alt="Output Gemini 2.5 Pro cho Tác vụ 3 - Ngữ pháp Tiếng Anh" />
+            <figcaption>Hình 3.4: Minh chứng đầu ra Tác vụ 3 (Tạo bộ câu hỏi ôn tập Ngữ pháp Tiếng Anh có mục tiêu).</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sec-4">
+      <h2 class="section-title"><span class="section-num">4</span> Phân tích kỹ thuật Prompt Engineering</h2>
+      <div class="card prose">
+        <p>Qua 3 tác vụ thực nghiệm, 5 yếu tố quyết định chất lượng một Prompt xuất sắc gồm:</p>
+        <ol>
+          <li><strong>Role-playing (Nhập vai):</strong> Thiết lập ngay ngữ cảnh chuyên môn và tông giọng phù hợp.</li>
+          <li><strong>Target Audience (Đối tượng đích):</strong> Buộc AI điều chỉnh độ phức tạp của thuật ngữ.</li>
+          <li><strong>Chain-of-Thought (Tư duy từng bước):</strong> Đặc biệt hiệu quả với Toán học/Lập trình để giảm lỗi nhảy bước và cảnh báo bẫy tư duy.</li>
+          <li><strong>Constraints &amp; Formatting (Ràng buộc định dạng):</strong> Yêu cầu bảng, sơ đồ hoặc danh sách câu hỏi cụ thể giúp đầu ra dễ đọc.</li>
+          <li><strong>Clear Goal (Mục tiêu cuối):</strong> Chốt rõ giá trị cốt lõi cần truyền tải (ví dụ: <em>Single Source of Truth</em>).</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="sec-5">
+      <h2 class="section-title"><span class="section-num">5</span> Ứng dụng vào ngành Khoa học dữ liệu</h2>
+      <div class="card prose">
+        <p>
+          Kiến trúc Medallion (Bronze → Silver → Gold) trong Tác vụ 1 chính là kiến trúc lõi của <strong>Data Engineering</strong> hiện đại. Việc làm chủ Prompt Engineering không chỉ giúp mình tự học nhanh các khái niệm phức tạp (Giải tích, Kiến trúc dữ liệu) mà còn là kỹ năng nền tảng để xây dựng các hệ thống <strong>LLM Applications / AI Agents</strong> trong tương lai.
+        </p>
+      </div>
+    </section>
+
+    <div class="callout callout-ai">
+      <div class="callout-title">Tuyên bố sử dụng AI (AI Disclosure) &amp; Tài liệu tham khảo (APA 7)</div>
+      <p style="font-size:0.9rem; margin-bottom:0.5rem;">
+        <strong>AI Disclosure:</strong> Công cụ <em>Google Gemini 2.5 Pro</em> được sử dụng làm đối tượng thực nghiệm sinh đầu ra cho 9 phiên bản Prompt. Toàn bộ thiết kế Prompt, bảng tiêu chí và phân tích kỹ thuật do tác giả tự thực hiện.
+      </p>
+      <p style="font-size:0.88rem; color:var(--text-muted); margin:0;">
+        <strong>Tài liệu tham khảo:</strong> Google. (2025). <em>Gemini 2.5 Pro</em> [Large language model]. https://gemini.google.com · Databricks. (2024). <em>What is a medallion architecture?</em> https://www.databricks.com/glossary/medallion-architecture
+      </p>
+    </div>
+
+    <div class="page-nav">
+      <a href="bai-2.html" class="btn btn-outline">← Bài 2</a>
+      <a href="bai-4.html" class="btn btn-primary">Tiếp theo: Bài 4 →</a>
+    </div>
+  </main>
+
+  <footer class="mega-footer">
+    <div class="mega-footer-inner">
+      <div class="mega-footer-grid">
+        <div>
+          <div class="mega-col-title">Sitemap</div>
+          <ul class="mega-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="projects.html">Dự án (06 bài)</a></li>
+            <li><a href="summary.html">Tổng kết</a></li>
+            <li><a href="bai-6.html">Infographic &amp; AI Ethics</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="mega-col-title">Details</div>
+          <ul class="mega-links">
+            <li>Phan Tuệ Anh · MSSV: 26000285</li>
+            <li>Lớp K71A5 Khoa học dữ liệu</li>
+            <li>ĐH Khoa học Tự nhiên (HUS - ĐHQGHN)</li>
+            <li>Gia Lâm, Hà Nội, Việt Nam</li>
+          </ul>
+        </div>
+        <div>
+          <div class="mega-col-title">Connect</div>
+          <ul class="mega-links">
+            <li><a href="mailto:26000285@hus.edu.vn">26000285@hus.edu.vn ↗</a></li>
+            <li><a href="mailto:tueanh96207@gmail.com">tueanh96207@gmail.com ↗</a></li>
+            <li><a href="tel:0339466340">0339466340 ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mega-bottom">
+        <div class="footer-inner">
+          <img class="footer-logo" src="assets/images/hus-logo.png" alt="Logo HUS" />
+          <span>© 2026 PHAN TUỆ ANH</span>
+        </div>
+        <span>K71A5 KHOA HỌC DỮ LIỆU</span>
+        <span>HUS - ĐHQGHN · DIGITAL PORTFOLIO</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
