@@ -827,6 +827,47 @@ figure.evidence figcaption {
   flex-wrap: wrap;
 }
 
+/* About Me Portrait Showcase */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+@media (max-width: 860px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.portrait-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+.portrait-frame {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-md);
+  background: var(--surface-solid);
+  aspect-ratio: 3 / 4;
+}
+
+.portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.35s ease;
+}
+
+.portrait-frame:hover img {
+  transform: scale(1.04);
+}
+
 /* Contact 3-col Grid */
 .contact-grid {
   display: grid;
