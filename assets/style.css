@@ -843,8 +843,7 @@ figure.evidence figcaption {
 
 .portrait-gallery {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.9rem;
+  grid-template-columns: 1fr;
 }
 
 .portrait-frame {
@@ -853,7 +852,8 @@ figure.evidence figcaption {
   border: 1px solid var(--border-glass);
   box-shadow: var(--shadow-md);
   background: var(--surface-solid);
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 3;
+  height: 100%;
 }
 
 .portrait-frame img {
