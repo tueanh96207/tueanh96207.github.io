@@ -944,7 +944,7 @@ figure.evidence figcaption {
 
 .mega-footer-grid {
   display: grid;
-  grid-template-columns: 1.3fr 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
   padding-bottom: 2rem;
   border-bottom: 1px solid var(--border);
