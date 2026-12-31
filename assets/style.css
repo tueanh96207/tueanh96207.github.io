@@ -829,7 +829,7 @@ figure.evidence figcaption {
 /* About Me Portrait Showcase */
 .about-grid {
   display: grid;
-  grid-template-columns: 1.25fr 1fr;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
   gap: 1.5rem;
   align-items: stretch;
 }
@@ -842,7 +842,9 @@ figure.evidence figcaption {
 
 .portrait-gallery {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  width: 100%;
 }
 
 .portrait-frame {
@@ -852,7 +854,8 @@ figure.evidence figcaption {
   box-shadow: var(--shadow-md);
   background: var(--surface-solid);
   aspect-ratio: 4 / 3;
-  height: 100%;
+  width: 100%;
+  min-width: 0;
 }
 
 .portrait-frame img {
